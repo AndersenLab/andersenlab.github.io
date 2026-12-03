@@ -18,6 +18,13 @@
   photo: amanda-shaver.jpg
   email: amanda.shaver@jhu.edu
 
+- first_name: Marc
+  last_name: Borchert
+  title: Postdoctoral Researcher
+  pub_names: ["Borchert M"]
+  photo: MarcBorchert.jpg
+  email: marcborchertt@gmail.com
+
 - first_name: Nikita
   last_name: Jhaveri
   title: Postdoctoral Researcher
@@ -63,6 +70,13 @@
   title: Technician
   photo: LynnShambles.jpg
   email: mshambl2@jhu.edu
+
+- first_name: Jackie
+  last_name: Hellinga
+  pub_names: ["Hellinga J"]
+  title: Technician
+  photo: JackieHellinga.jpg
+  email: jacqueline.hellinga@gmail.com
   
 #===================#
 # Graduate Students #
