@@ -1817,6 +1817,20 @@
   PMID: 28819099
   Title: The genetic basis of natural variation in a phoretic behavior
 - Authors:
+  - Garcia-Gonzalez AP
+  - Ritter AD
+  - Shrestha S
+  - Andersen EC
+  - Yilmaz LS
+  - Walhout AJM
+  Corresponding_Authors:
+  - Walhout AJM: marian.walhout@umassmed.edu
+  DOI: 10.1016/j.cell.2017.03.046
+  Date_Published: 2017 Apr 20
+  Journal: Cell
+  PDF: 2017GarciaGonzalezCell
+  Title: Bacterial Metabolism Affects the <em>C. elegans</em> Response to Cancer Chemotherapeutics
+- Authors:
   - Zdraljevic S
   - Strand C
   - Seidel HS
@@ -1830,12 +1844,7 @@
   Journal: PLOS Genetics
   PDF: 2017Zdraljevic
   PMID: 28700616
-  Title: Natural variation in a single amino acid underlies physiological responses
-    to topoisomerase II poisons
-  pub_data:
-    files:
-      SuppMaterial.zip:
-        title: Supplemental Material
+  Title: Natural variation in a single amino acid underlies physiological responses to topoisomerase II poisons
 - Authors:
   - Cook DE
   - Andersen EC
